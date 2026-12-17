@@ -1,0 +1,51 @@
+[
+  {
+    "resource_id": "RES-PC-01",
+    "name": "Desktop Computers",
+    "total": 50,
+    "available": 42,
+    "assigned": 8
+  },
+  {
+    "resource_id": "RES-PRJ-01",
+    "name": "Projectors",
+    "total": 20,
+    "available": 15,
+    "assigned": 5
+  },
+  {
+    "resource_id": "RES-CHR-01",
+    "name": "Chairs",
+    "total": 200,
+    "available": 180,
+    "assigned": 20
+  },
+  {
+    "resource_id": "RES-PRT-01",
+    "name": "Printers",
+    "total": 15,
+    "available": 12,
+    "assigned": 3
+  },
+  {
+    "resource_id": "RES-TB-01",
+    "name": "Tables",
+    "total": 80,
+    "available": 70,
+    "assigned": 10
+  },
+  {
+    "resource_id": "RES-WB-01",
+    "name": "Whiteboards",
+    "total": 30,
+    "available": 28,
+    "assigned": 2
+  },
+  {
+    "resource_id": "RES-AC-01",
+    "name": "Portable AC Units",
+    "total": 10,
+    "available": 7,
+    "assigned": 3
+  }
+]

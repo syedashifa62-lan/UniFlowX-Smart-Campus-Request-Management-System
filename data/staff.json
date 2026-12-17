@@ -1,0 +1,87 @@
+[
+  {
+    "staff_id": "STF-001",
+    "name": "Ahmed Khan",
+    "skills": [
+      "Electrical",
+      "Maintenance"
+    ],
+    "location": "Admin Block",
+    "available": true,
+    "active_tasks": 1,
+    "completed_tasks": 42
+  },
+  {
+    "staff_id": "STF-002",
+    "name": "Sara Malik",
+    "skills": [
+      "Cleaning",
+      "Furniture"
+    ],
+    "location": "Library",
+    "available": true,
+    "active_tasks": 0,
+    "completed_tasks": 67
+  },
+  {
+    "staff_id": "STF-003",
+    "name": "Imran Ali",
+    "skills": [
+      "IT Support",
+      "Network",
+      "Classroom Equipment"
+    ],
+    "location": "CS Department",
+    "available": true,
+    "active_tasks": 1,
+    "completed_tasks": 55
+  },
+  {
+    "staff_id": "STF-004",
+    "name": "Fatima Noor",
+    "skills": [
+      "Network",
+      "IT Support"
+    ],
+    "location": "Lab Complex",
+    "available": true,
+    "active_tasks": 0,
+    "completed_tasks": 38
+  },
+  {
+    "staff_id": "STF-005",
+    "name": "Hassan Raza",
+    "skills": [
+      "Plumbing",
+      "Maintenance"
+    ],
+    "location": "Hostel A",
+    "available": false,
+    "active_tasks": 2,
+    "completed_tasks": 29
+  },
+  {
+    "staff_id": "STF-006",
+    "name": "Ayesha Siddiqui",
+    "skills": [
+      "Security",
+      "Maintenance"
+    ],
+    "location": "Main Gate",
+    "available": true,
+    "active_tasks": 0,
+    "completed_tasks": 51
+  },
+  {
+    "staff_id": "STF-007",
+    "name": "Bilal Ahmed",
+    "skills": [
+      "Electrical",
+      "IT Support"
+    ],
+    "location": "EE Department",
+    "available": true,
+    "active_tasks": 0,
+    "completed_tasks": 33
+  }
+]

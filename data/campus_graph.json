@@ -1,0 +1,111 @@
+{
+  "vertices": [
+    "Main Gate",
+    "Admin Block",
+    "Library",
+    "CS Department",
+    "EE Department",
+    "ME Department",
+    "Cafeteria",
+    "Hostel A",
+    "Hostel B",
+    "Sports Complex",
+    "Auditorium",
+    "Lab Complex",
+    "Parking Lot",
+    "Medical Center",
+    "Student Center"
+  ],
+  "edges": [
+    {
+      "from": "Main Gate",
+      "to": "Admin Block",
+      "weight": 120
+    },
+    {
+      "from": "Main Gate",
+      "to": "Parking Lot",
+      "weight": 80
+    },
+    {
+      "from": "Admin Block",
+      "to": "Library",
+      "weight": 90
+    },
+    {
+      "from": "Admin Block",
+      "to": "Student Center",
+      "weight": 70
+    },
+    {
+      "from": "Library",
+      "to": "CS Department",
+      "weight": 60
+    },
+    {
+      "from": "Library",
+      "to": "Auditorium",
+      "weight": 100
+    },
+    {
+      "from": "CS Department",
+      "to": "Lab Complex",
+      "weight": 50
+    },
+    {
+      "from": "CS Department",
+      "to": "EE Department",
+      "weight": 75
+    },
+    {
+      "from": "EE Department",
+      "to": "ME Department",
+      "weight": 80
+    },
+    {
+      "from": "ME Department",
+      "to": "Sports Complex",
+      "weight": 110
+    },
+    {
+      "from": "Student Center",
+      "to": "Cafeteria",
+      "weight": 40
+    },
+    {
+      "from": "Cafeteria",
+      "to": "Hostel A",
+      "weight": 150
+    },
+    {
+      "from": "Hostel A",
+      "to": "Hostel B",
+      "weight": 60
+    },
+    {
+      "from": "Hostel B",
+      "to": "Medical Center",
+      "weight": 90
+    },
+    {
+      "from": "Sports Complex",
+      "to": "Medical Center",
+      "weight": 130
+    },
+    {
+      "from": "Lab Complex",
+      "to": "Auditorium",
+      "weight": 85
+    },
+    {
+      "from": "Parking Lot",
+      "to": "Sports Complex",
+      "weight": 140
+    },
+    {
+      "from": "Admin Block",
+      "to": "CS Department",
+      "weight": 110
+    }
+  ]
+}
